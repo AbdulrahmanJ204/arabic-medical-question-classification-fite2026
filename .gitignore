@@ -227,6 +227,6 @@ __marimo__/
 *.csv
 *.docx
 tweets_cbow*
-*.txt
+# *.txt
 *.tsv
 data/
