@@ -230,3 +230,4 @@ tweets_cbow*
 # *.txt
 *.tsv
 data/
+outputs/
